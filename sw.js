@@ -7,7 +7,7 @@
 /* eslint-env serviceworker */
 
 // Bump when the app's files change, so old caches are dropped on activate.
-const VERSION = "0.1.0";
+const VERSION = "0.1.1";
 const CACHE = `sunset-shell-${VERSION}`;
 
 // PRECACHE-START (tests/unit/app-files.test.js checks this list matches the files on disk)

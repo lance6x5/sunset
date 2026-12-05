@@ -5,3 +5,6 @@ dist/
 # Browser-test profiles and scratch folders
 *-test-*/
 .chrome-profile*/
+
+# Local editor settings
+.claude/
