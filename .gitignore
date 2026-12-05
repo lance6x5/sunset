@@ -1,0 +1,7 @@
+# Build and share outputs (none are produced yet)
+dist/
+
+
+# Browser-test profiles and scratch folders
+*-test-*/
+.chrome-profile*/

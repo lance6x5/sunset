@@ -1,0 +1,14 @@
+{
+  "name": "Sunset: subscription tracker",
+  "short_name": "Sunset",
+  "description": "See what your subscriptions really cost, what renews soon, and cancel the ones you forgot. Runs on your device.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF7F0",
+  "theme_color": "#B83A22",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "sunset",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "author": "Silverlight DevTech",
+  "description": "Subscription tracker: what your recurring charges really cost, what renews soon, and how to cancel. Runs on your device only.",
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "test": "node --test \"tests/unit/**/*.test.js\"",
+    "test:browser": "node scripts/test-browser.mjs",
+    "typecheck": "node scripts/typecheck.mjs"
+  }
+}
